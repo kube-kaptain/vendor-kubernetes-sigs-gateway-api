@@ -37,5 +37,5 @@ manifests.
 ## Upstream
 
 - Repository: [kubernetes-sigs/gateway-api](https://github.com/kubernetes-sigs/gateway-api)
-- Supported version range: 1.0.0 to at least 1.5.1 (earlier versions totally different)
+- Supported version range: 1.0.0 to at least 1.7.0 (earlier versions totally different)
 - Channel: standard (GA and Beta APIs only)
